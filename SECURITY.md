@@ -19,7 +19,7 @@ A **Estação I.A** executa localmente (`127.0.0.1:49374`), orquestra CLIs de in
 
 Use um dos canais privados abaixo:
 
-1. **GitHub Security Advisories (preferencial):** na aba **Security → Advisories → Report a vulnerability** do repositório `GutoD4C/estacao-ai`.
+1. **GitHub Security Advisories (preferencial):** na aba **Security → Advisories → Report a vulnerability** do repositório `KerrKernel/estacao-ai`.
 2. **Contato direto:** envie um e-mail para `gus95993@gmail.com` com o assunto `[SECURITY] Estação I.A — <resumo curto>`.
 
 ### Prazos esperados
